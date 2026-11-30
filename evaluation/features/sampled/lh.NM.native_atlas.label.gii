@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GIFTI xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://brainvis.wustl.edu/caret6/xml_schemas/GIFTI_Caret.xsd"
+       Version="1"
+       NumberOfDataArrays="1">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
+         <Value><![CDATA[CortexLeft]]></Value>
+      </MD>
+   </MetaData>
+   <LabelTable>
+      <Label Key="0" Red="0" Green="0" Blue="0" Alpha="0"><![CDATA[Unassigned]]></Label>
+      <Label Key="1" Red="0.741176" Green="0.913725" Blue="0.231373" Alpha="1"><![CDATA[areas 1 and 2 of cortex]]></Label>
+      <Label Key="2" Red="1" Green="0.427451" Blue="0.231373" Alpha="1"><![CDATA[area 10 of cortex]]></Label>
+      <Label Key="3" Red="0.913725" Green="0.74902" Blue="0.231373" Alpha="1"><![CDATA[area 11 of cortex]]></Label>
+      <Label Key="4" Red="0.913725" Green="0.811765" Blue="0.462745" Alpha="1"><![CDATA[area 13 of cortex lateral part]]></Label>
+      <Label Key="5" Red="1" Green="0.780392" Blue="0" Alpha="1"><![CDATA[area 13 of cortex medial part]]></Label>
+      <Label Key="6" Red="0.831373" Green="0.658824" Blue="0" Alpha="1"><![CDATA[area 13a of cortex]]></Label>
+      <Label Key="7" Red="0.913725" Green="0.737255" Blue="0" Alpha="1"><![CDATA[area 13b of cortex]]></Label>
+      <Label Key="8" Red="0.913725" Green="0.580392" Blue="0" Alpha="1"><![CDATA[area 14 of cortex caudal part]]></Label>
+      <Label Key="9" Red="0.913725" Green="0.717647" Blue="0.34902" Alpha="1"><![CDATA[area 14 of cortex rostral part]]></Label>
+      <Label Key="10" Red="0.819608" Green="1" Blue="0.521569" Alpha="1"><![CDATA[area 19 of cortex dorsointermediate part]]></Label>
+      <Label Key="11" Red="0.576471" Green="0.937255" Blue="0" Alpha="1"><![CDATA[area 19 of cortex medial part]]></Label>
+      <Label Key="12" Red="1" Green="0.905882" Blue="0.231373" Alpha="1"><![CDATA[area 23 of cortex ventral part]]></Label>
+      <Label Key="13" Red="1" Green="0.964706" Blue="0.698039" Alpha="1"><![CDATA[area 23a of cortex]]></Label>
+      <Label Key="14" Red="0.937255" Green="0.862745" Blue="0.231373" Alpha="1"><![CDATA[area 23b of cortex]]></Label>
+      <Label Key="15" Red="0.87451" Green="0.835294" Blue="0.462745" Alpha="1"><![CDATA[area 23c of cortex]]></Label>
+      <Label Key="16" Red="1" Green="0.701961" Blue="0.698039" Alpha="1"><![CDATA[area 24a of cortex]]></Label>
+      <Label Key="17" Red="0.87451" Green="0.0313726" Blue="0" Alpha="1"><![CDATA[area 24b of cortex]]></Label>
+      <Label Key="18" Red="1" Green="0.388235" Blue="0.34902" Alpha="1"><![CDATA[area 24c of cortex]]></Label>
+      <Label Key="19" Red="1" Green="0.0862745" Blue="0" Alpha="1"><![CDATA[area 24d of cortex]]></Label>
+      <Label Key="20" Red="1" Green="0.901961" Blue="0.698039" Alpha="1"><![CDATA[area 25 of cortex]]></Label>
+      <Label Key="21" Red="0.87451" Green="0.819608" Blue="0.231373" Alpha="1"><![CDATA[area 29a-c of cortex]]></Label>
+      <Label Key="22" Red="0.937255" Green="0.901961" Blue="0.462745" Alpha="1"><![CDATA[area 29d of cortex]]></Label>
+      <Label Key="23" Red="1" Green="0.937255" Blue="0" Alpha="1"><![CDATA[area 30 of cortex]]></Label>
+      <Label Key="24" Red="1" Green="0.972549" Blue="0.462745" Alpha="1"><![CDATA[area 31 of cortex]]></Label>
+      <Label Key="25" Red="1" Green="0.694118" Blue="0" Alpha="1"><![CDATA[area 32 of cortex]]></Label>
+      <Label Key="26" Red="1" Green="0.811765" Blue="0.34902" Alpha="1"><![CDATA[area 32 of cortex ventral part]]></Label>
+      <Label Key="27" Red="0.305882" Green="0.831373" Blue="0" Alpha="1"><![CDATA[area 35 of cortex]]></Label>
+      <Label Key="28" Red="0.627451" Green="0.913725" Blue="0.462745" Alpha="1"><![CDATA[area 36 of cortex]]></Label>
+      <Label Key="29" Red="0.792157" Green="1" Blue="0.231373" Alpha="1"><![CDATA[area 3a of cortex (somatosensory)]]></Label>
+      <Label Key="30" Red="0.847059" Green="1" Blue="0.462745" Alpha="1"><![CDATA[area 3b of cortex (somatosensory)]]></Label>
+      <Label Key="31" Red="0.447059" Green="0.913725" Blue="0" Alpha="1"><![CDATA[area 45 of cortex]]></Label>
+      <Label Key="32" Red="0.913725" Green="0.588235" Blue="0.462745" Alpha="1"><![CDATA[area 46 of cortex dorsal part]]></Label>
+      <Label Key="33" Red="1" Green="0.615686" Blue="0.462745" Alpha="1"><![CDATA[area 46 of cortex ventral part]]></Label>
+      <Label Key="34" Red="0.839216" Green="1" Blue="0.698039" Alpha="1"><![CDATA[area 47 (old 12) of cortex lateral part]]></Label>
+      <Label Key="35" Red="0.45098" Green="1" Blue="0" Alpha="1"><![CDATA[area 47 (old 12) of cortex medial part]]></Label>
+      <Label Key="36" Red="0.627451" Green="1" Blue="0.34902" Alpha="1"><![CDATA[area 47 (old 12) of cortex orbital part]]></Label>
+      <Label Key="37" Red="0.929412" Green="1" Blue="0.462745" Alpha="1"><![CDATA[area 4 of cortex parts a and b (primary motor)]]></Label>
+      <Label Key="38" Red="0.784314" Green="0.913725" Blue="0" Alpha="1"><![CDATA[area 4 of cortex part c (primary motor)]]></Label>
+      <Label Key="39" Red="0.878431" Green="1" Blue="0.231373" Alpha="1"><![CDATA[area 6 of cortex dorsocaudal part]]></Label>
+      <Label Key="40" Red="0.690196" Green="0.831373" Blue="0" Alpha="1"><![CDATA[area 6 of cortex dorsorostral part]]></Label>
+      <Label Key="41" Red="0.815686" Green="1" Blue="0" Alpha="1"><![CDATA[area 6 of cortex medial (supplementary motor) part]]></Label>
+      <Label Key="42" Red="0.784314" Green="0.913725" Blue="0.231373" Alpha="1"><![CDATA[area 6 of cortex ventral part a]]></Label>
+      <Label Key="43" Red="0.937255" Green="1" Blue="0.698039" Alpha="1"><![CDATA[area 6 of cortex ventral part b]]></Label>
+      <Label Key="44" Red="0.815686" Green="0.913725" Blue="0.462745" Alpha="1"><![CDATA[area 8 of cortex caudal part]]></Label>
+      <Label Key="45" Red="0.913725" Green="0.435294" Blue="0.231373" Alpha="1"><![CDATA[area 8a of cortex dorsal part]]></Label>
+      <Label Key="46" Red="1" Green="0.792157" Blue="0.698039" Alpha="1"><![CDATA[area 8a of cortex ventral par]]></Label>
+      <Label Key="47" Red="1" Green="0.32549" Blue="0" Alpha="1"><![CDATA[area 8b of cortex]]></Label>
+      <Label Key="48" Red="0.913725" Green="0.313726" Blue="0" Alpha="1"><![CDATA[area 9 of cortex]]></Label>
+      <Label Key="50" Red="0.913725" Green="0.34902" Blue="0" Alpha="1"><![CDATA[agranular insular cortex]]></Label>
+      <Label Key="51" Red="0.996078" Green="1" Blue="0.462745" Alpha="1"><![CDATA[anterior intraparietal area of cortex]]></Label>
+      <Label Key="52" Red="0" Green="1" Blue="0.14902" Alpha="1"><![CDATA[amygdalopiriform transition area]]></Label>
+      <Label Key="54" Red="0.87451" Green="0.109804" Blue="0" Alpha="1"><![CDATA[auditory cortex primary area]]></Label>
+      <Label Key="55" Red="0.937255" Green="0.278431" Blue="0.172549" Alpha="1"><![CDATA[auditory cortex anterolateral area]]></Label>
+      <Label Key="56" Red="0.937255" Green="0.431373" Blue="0.34902" Alpha="1"><![CDATA[auditory cortex caudolateral area]]></Label>
+      <Label Key="57" Red="0.937255" Green="0.137255" Blue="0" Alpha="1"><![CDATA[auditory cortex caudomedial area]]></Label>
+      <Label Key="58" Red="1" Green="0.301961" Blue="0.172549" Alpha="1"><![CDATA[auditory cortex caudal parabelt area]]></Label>
+      <Label Key="59" Red="1" Green="0.160784" Blue="0" Alpha="1"><![CDATA[auditory cortex middle lateral area]]></Label>
+      <Label Key="60" Red="0.87451" Green="0.439216" Blue="0.34902" Alpha="1"><![CDATA[auditory cortex rostral area]]></Label>
+      <Label Key="61" Red="0.87451" Green="0.584314" Blue="0.521569" Alpha="1"><![CDATA[auditory cortex rostromedial area]]></Label>
+      <Label Key="62" Red="0.811765" Green="0.290196" Blue="0.172549" Alpha="1"><![CDATA[auditory cortex rostral parabelt]]></Label>
+      <Label Key="63" Red="1" Green="0.47451" Blue="0.34902" Alpha="1"><![CDATA[auditory cortex rostrotemporal]]></Label>
+      <Label Key="64" Red="0.937255" Green="0.603922" Blue="0.521569" Alpha="1"><![CDATA[auditory cortex rostrotemporal lateral area]]></Label>
+      <Label Key="65" Red="0.811765" Green="0.168627" Blue="0" Alpha="1"><![CDATA[auditory cortex rostrotemporal medial area]]></Label>
+      <Label Key="67" Red="0.913725" Green="0.643137" Blue="0.462745" Alpha="1"><![CDATA[dysgranular insular cortex]]></Label>
+      <Label Key="70" Red="0.313726" Green="0.913725" Blue="0" Alpha="1"><![CDATA[entorhinal cortex]]></Label>
+      <Label Key="71" Red="0.6" Green="0.87451" Blue="0.172549" Alpha="1"><![CDATA[fundus of superior temporal sulcus area of cortex]]></Label>
+      <Label Key="72" Red="0.831373" Green="0.337255" Blue="0" Alpha="1"><![CDATA[granular insular cortex]]></Label>
+      <Label Key="73" Red="1" Green="0.858824" Blue="0.231373" Alpha="1"><![CDATA[gustatory cortex]]></Label>
+      <Label Key="75" Red="1" Green="0.823529" Blue="0.698039" Alpha="1"><![CDATA[insular proisocortex]]></Label>
+      <Label Key="76" Red="0.866667" Green="0.87451" Blue="0.462745" Alpha="1"><![CDATA[lateral intraparietal area of cortex]]></Label>
+      <Label Key="79" Red="0.917647" Green="0.937255" Blue="0.231373" Alpha="1"><![CDATA[medial intraparietal area of cortex]]></Label>
+      <Label Key="81" Red="0.662745" Green="0.87451" Blue="0.34902" Alpha="1"><![CDATA[medial superior temporal area of cortex]]></Label>
+      <Label Key="83" Red="1" Green="0.909804" Blue="0.462745" Alpha="1"><![CDATA[orbital periallocortex]]></Label>
+      <Label Key="84" Red="1" Green="0.952941" Blue="0.698039" Alpha="1"><![CDATA[orbital proisocortex]]></Label>
+      <Label Key="85" Red="0.901961" Green="0.937255" Blue="0" Alpha="1"><![CDATA[occipito-parietal transitional area of cortex]]></Label>
+      <Label Key="87" Red="0.913725" Green="0.937255" Blue="0.462745" Alpha="1"><![CDATA[parietal area PE]]></Label>
+      <Label Key="88" Red="0.823529" Green="0.87451" Blue="0" Alpha="1"><![CDATA[parietal area PE caudal part]]></Label>
+      <Label Key="89" Red="0.831373" Green="0.87451" Blue="0.231373" Alpha="1"><![CDATA[parietal area PF (cortex)]]></Label>
+      <Label Key="90" Red="0.941176" Green="1" Blue="0.231373" Alpha="1"><![CDATA[parietal area PFG (cortex)]]></Label>
+      <Label Key="91" Red="0.972549" Green="1" Blue="0.698039" Alpha="1"><![CDATA[parietal area PG]]></Label>
+      <Label Key="92" Red="0.87451" Green="0.839216" Blue="0" Alpha="1"><![CDATA[parietal area PG medial part (cortex)]]></Label>
+      <Label Key="93" Red="1" Green="0.619608" Blue="0.231373" Alpha="1"><![CDATA[parietal areas PGa and IPa (fundus of superior temporal ventral area)]]></Label>
+      <Label Key="96" Red="1" Green="0.431373" Blue="0" Alpha="1"><![CDATA[parainsular cortex lateral part]]></Label>
+      <Label Key="97" Red="1" Green="0.701961" Blue="0.462745" Alpha="1"><![CDATA[parainsular cortex medial part]]></Label>
+      <Label Key="100" Red="0" Green="1" Blue="0.647059" Alpha="1"><![CDATA[piriform cortex]]></Label>
+      <Label Key="103" Red="0.580392" Green="0.913725" Blue="0.34902" Alpha="1"><![CDATA[proisocortical motor region (precentral opercular cortex)]]></Label>
+      <Label Key="104" Red="0.937255" Green="0.905882" Blue="0" Alpha="1"><![CDATA[prostriate area]]></Label>
+      <Label Key="105" Red="0.913725" Green="0.545098" Blue="0.231373" Alpha="1"><![CDATA[retroinsular area (cortex)]]></Label>
+      <Label Key="106" Red="0.909804" Green="1" Blue="0.698039" Alpha="1"><![CDATA[secondary somatosensory cortex external part]]></Label>
+      <Label Key="107" Red="0.772549" Green="0.913725" Blue="0.462745" Alpha="1"><![CDATA[secondary somatosensory cortex internal part]]></Label>
+      <Label Key="108" Red="0.615686" Green="0.913725" Blue="0" Alpha="1"><![CDATA[secondary somatosensory cortex parietal rostral area]]></Label>
+      <Label Key="109" Red="0.654902" Green="1" Blue="0" Alpha="1"><![CDATA[secondary somatosensory cortex parietal ventral area]]></Label>
+      <Label Key="111" Red="1" Green="0.623529" Blue="0.521569" Alpha="1"><![CDATA[superior temporal rostral area (cortex)]]></Label>
+      <Label Key="112" Red="0.913725" Green="0.588235" Blue="0.231373" Alpha="1"><![CDATA[temporal area TE1 (inferior temporal cortex)]]></Label>
+      <Label Key="113" Red="0.913725" Green="0.705882" Blue="0.462745" Alpha="1"><![CDATA[temporal area TE2 (inferior temporal cortex)]]></Label>
+      <Label Key="114" Red="0.913725" Green="0.501961" Blue="0" Alpha="1"><![CDATA[temporal area TE3 (inferior temporal cortex)]]></Label>
+      <Label Key="115" Red="1" Green="0.866667" Blue="0.698039" Alpha="1"><![CDATA[temporal area TE occipital part]]></Label>
+      <Label Key="116" Red="0.796078" Green="1" Blue="0.698039" Alpha="1"><![CDATA[temporal area TF]]></Label>
+      <Label Key="117" Red="0.317647" Green="1" Blue="0" Alpha="1"><![CDATA[temporal area TF occipital part]]></Label>
+      <Label Key="118" Red="0.443137" Green="0.913725" Blue="0.231373" Alpha="1"><![CDATA[temporal area TH]]></Label>
+      <Label Key="119" Red="0.458824" Green="1" Blue="0.231373" Alpha="1"><![CDATA[temporal area TL]]></Label>
+      <Label Key="120" Red="0.615686" Green="1" Blue="0.462745" Alpha="1"><![CDATA[temporal area TL occipital part]]></Label>
+      <Label Key="121" Red="1" Green="0.772549" Blue="0.462745" Alpha="1"><![CDATA[temporo-parieto-occipital association area (superior temporal polysensory cortex)]]></Label>
+      <Label Key="122" Red="1" Green="0.592157" Blue="0" Alpha="1"><![CDATA[temporopolar proisocortex]]></Label>
+      <Label Key="123" Red="1" Green="0.592157" Blue="0.231373" Alpha="1"><![CDATA[temporal proisocortex]]></Label>
+      <Label Key="124" Red="0.87451" Green="0.329412" Blue="0.172549" Alpha="1"><![CDATA[temporoparietal transitional area]]></Label>
+      <Label Key="126" Red="0.733333" Green="1" Blue="0.34902" Alpha="1"><![CDATA[primary visual cortex]]></Label>
+      <Label Key="127" Red="0.764706" Green="0.937255" Blue="0.521569" Alpha="1"><![CDATA[visual area 2]]></Label>
+      <Label Key="128" Red="0.501961" Green="0.87451" Blue="0" Alpha="1"><![CDATA[visual area 3 (ventrolateral posterior area)]]></Label>
+      <Label Key="129" Red="0.643137" Green="1" Blue="0.172549" Alpha="1"><![CDATA[visual area 3A (dorsoanterior area)]]></Label>
+      <Label Key="130" Red="0.556863" Green="1" Blue="0" Alpha="1"><![CDATA[visual area 4 (ventrolatereral anterior area)]]></Label>
+      <Label Key="131" Red="0.596078" Green="0.937255" Blue="0.172549" Alpha="1"><![CDATA[visual area 4 transitional part (middle temporal crescent)]]></Label>
+      <Label Key="132" Red="0.713726" Green="0.87451" Blue="0.521569" Alpha="1"><![CDATA[visual area 5 (middle temporal area)]]></Label>
+      <Label Key="133" Red="0.662745" Green="0.937255" Blue="0.34902" Alpha="1"><![CDATA[visual area 6 (dorsomedial area)]]></Label>
+      <Label Key="134" Red="0.427451" Green="0.811765" Blue="0" Alpha="1"><![CDATA[visual area 6A (posterior parietal medial area)]]></Label>
+      <Label Key="135" Red="0.901961" Green="1" Blue="0" Alpha="1"><![CDATA[ventral intraparietal area of cortex]]></Label>
+   </LabelTable>
+<DataArray Intent="NIFTI_INTENT_LABEL"
+           DataType="NIFTI_TYPE_INT32"
+           ArrayIndexingOrder="RowMajorOrder"
+           Dimensionality="1"
+           Dim0="39345"
+           Encoding="GZipBase64Binary"
+           Endian="LittleEndian"
+           ExternalFileName=""
+           ExternalFileOffset="0">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[Name]]></Name>
+         <Value><![CDATA[#1]]></Value>
+      </MD>
+   </MetaData>
+   <Data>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</Data>
+</DataArray>
+</GIFTI>

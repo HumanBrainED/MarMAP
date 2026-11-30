@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GIFTI xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://brainvis.wustl.edu/caret6/xml_schemas/GIFTI_Caret.xsd"
+       Version="1"
+       NumberOfDataArrays="1">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
+         <Value><![CDATA[CortexLeft]]></Value>
+      </MD>
+   </MetaData>
+   <LabelTable>
+      <Label Key="0" Red="1" Green="1" Blue="1" Alpha="0"><![CDATA[???]]></Label>
+   </LabelTable>
+<DataArray Intent="NIFTI_INTENT_SHAPE"
+           DataType="NIFTI_TYPE_FLOAT32"
+           ArrayIndexingOrder="RowMajorOrder"
+           Dimensionality="1"
+           Dim0="39345"
+           Encoding="GZipBase64Binary"
+           Endian="LittleEndian"
+           ExternalFileName=""
+           ExternalFileOffset="0">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[Name]]></Name>
+         <Value><![CDATA[#1]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[PaletteColorMapping]]></Name>
+         <Value><![CDATA[<PaletteColorMapping Version="1">
+   <ScaleMode>MODE_AUTO_SCALE_ABSOLUTE_PERCENTAGE</ScaleMode>
+   <AutoScalePercentageValues>98.000000 2.000000 2.000000 98.000000</AutoScalePercentageValues>
+   <AutoScaleAbsolutePercentageValues>2.000000 98.000000</AutoScaleAbsolutePercentageValues>
+   <UserScaleValues>-100.000000 0.000000 0.000000 100.000000</UserScaleValues>
+   <PaletteName>ROY-BIG-BL</PaletteName>
+   <InterpolatePalette>true</InterpolatePalette>
+   <InvertPalette>OFF</InvertPalette>
+   <DisplayPositiveData>true</DisplayPositiveData>
+   <DisplayZeroData>false</DisplayZeroData>
+   <DisplayNegativeData>true</DisplayNegativeData>
+   <ThresholdTest>THRESHOLD_TEST_SHOW_OUTSIDE</ThresholdTest>
+   <ThresholdType>THRESHOLD_TYPE_OFF</ThresholdType>
+   <ThresholdFailureInGreen>false</ThresholdFailureInGreen>
+   <ThresholdNormalValues>-1.000000 1.000000</ThresholdNormalValues>
+   <ThresholdMappedValues>-1.000000 1.000000</ThresholdMappedValues>
+   <ThresholdMappedAvgAreaValues>-1.000000 1.000000</ThresholdMappedAvgAreaValues>
+   <ThresholdDataName></ThresholdDataName>
+   <ThresholdRangeMode>PALETTE_THRESHOLD_RANGE_MODE_FILE</ThresholdRangeMode>
+   <ThresholdLowHighLinked>false</ThresholdLowHighLinked>
+   <ThresholdOutlineDrawingMode>OFF</ThresholdOutlineDrawingMode>
+   <ThresholdOutlineDrawingColor>WHITE</ThresholdOutlineDrawingColor>
+   <HistogramRangeMode>PALETTE_HISTOGRAM_RANGE_ALL</HistogramRangeMode>
+   <HistogramBarsVisible>true</HistogramBarsVisible>
+   <HistogramEnvelopeVisible>false</HistogramEnvelopeVisible>
+   <HistogramBarsColor>CUSTOM</HistogramBarsColor>
+   <HistogramEnvelopeColor>RED</HistogramEnvelopeColor>
+   <HistogramEnvelopeLineWidthPercentage>0.5</HistogramEnvelopeLineWidthPercentage>
+   <HistogramNumberOfBuckets>100</HistogramNumberOfBuckets>
+   <NumericFormatMode>AUTO</NumericFormatMode>
+   <PrecisionDigits>2</PrecisionDigits>
+   <NumericSubivisions>0</NumericSubivisions>
+   <ColorBarValuesMode>DATA</ColorBarValuesMode>
+   <ShowTickMarksSelected>false</ShowTickMarksSelected>
+</PaletteColorMapping>
+]]></Value>
+      </MD>
+   </MetaData>
+   <Data>eJzt3bFx2zAUAFCXqd1lADfaIVTtu6ySHVjGrbrkLgvQA2QJZYBclolhEiJEgbZIS6JhvdckBCGI9Kn4+PgEb24AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD6ex2ZV5dr/bL9Wd/e32XMAAACUI8z7whxv6euA0o3lUAAArkmMiR6bpkqPT8G6FAAAXE66bjA1rh9+9tjPt32bi9WkDddGrJUwlXUBAOAcQjyceVbjIO6IsUguju1z9fk+L8Ux8dxrcXnXb1LN0diYoX14LtcGAADvVRIXV33bdvf/u/vN5Ng25tdjXBzy5zGPHsaOtTlx7P781LxlPajxeT7ejd8e1zPGBQDgPXopt3wiVcxzp7nqNPecnJtwDbV4FACgDGeP246tawAAgGsT877h32NywGJqAACgZLk5TWxra63n1FUX57muPNatm+cBAHDtcu/VvdS7du1hCAAA03Qx9Nni6NwaQb+O0M4Tfv74vN6/pu1Iu3gfAIDrkObTx+puQp9wbm6cPNyDph+33U/x97d/B/uoP/Vb9/1uq36Pxs1uX5t2L5smMw/YjJ4L4jwg3Scn369/XmPaHQMAAGPSvdeP6Ttsi3u0D/P67T7tTXXYtjqYb8y97vQ4t/f8/nynn8fEOU+7x3w7V3lqX6dzoXYdI85lVuHe1ul44b5D/3DfuXvNiWsjce7zlvfS4u8BAHBqc2v+x58zrndx8qWfM+6uafD99d78oOuzPlyXqUefFc7FoPHZYvHpMvzdAQDO54pirb26prg28NqH5rwTFwAAziHWoIzV5Lw1to85/+7wLHHw/rX33xVz8P11AADAckqNSbt8dlfrXxd5DwAAsKRS5wIAAFCC3N6Tw1qXkboSAAB4kdwuAFC6S+/btvT3AgDkvOX9fKf47uRwdE3zivbpAgA+GHkgAAAAAAAAAGCuJWs8AQAAAAAAAAAAAAAAAAAAAAAAAAAAAGAh9uemILXfKwAAAAAAAAAAAADF+fvw68vS10BZ7u43k34zD98/HVlrXT+P+9g0e+Onv9H/iWaCGA==</Data>
+</DataArray>
+</GIFTI>

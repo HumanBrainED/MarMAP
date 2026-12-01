@@ -1,6 +1,6 @@
 # Volumetric transforms
 
-The MarMAP [Zenodo release](https://doi.org/10.5281/zenodo.24698319) provides 14 ITK HDF5 composite transforms for use with ANTs. They cover seven bidirectional connections. Download the desired files to `volume_transforms/` and use the reference volumes from [the template inputs](../templates/README.md) for image resampling.
+The [MarMAP Zenodo release](https://doi.org/10.5281/zenodo.24698319) provides 14 individually downloadable ITK HDF5 composite transforms for use with ANTs. They cover seven bidirectional connections. Download the files you need to `volume_transforms/` and use the reference volumes listed in [the template README](../templates/README.md) for image resampling.
 
 ## Files and provenance
 
@@ -16,7 +16,7 @@ Transform filenames follow the image-resampling direction.
 | STPT ↔ BMA2.0 | `STPT_to_BMA2.0_Composite.h5` and `BMA2.0_to_STPT_Composite.h5` | Affine and nonlinear components from the BMA2.0 v5 release. |
 | MBM2.0 ↔ BMA2.0 | `MBM2.0_to_BMA2.0_Composite.h5` and `BMA2.0_to_MBM2.0_Composite.h5` | Affine and nonlinear components from the BMA2.0 v5 release. The MBM2.0 reference included in MarMAP is the symmetric 80 μm T2 image distributed with the Nencki–Monash interoperability package. The BMA2.0 v5 release does not identify the exact MBM2.0 image used to estimate the registration. |
 
-Sources [BMA2.0 v5 release](https://doi.org/10.6084/m9.figshare.29992687.v5), [RIKEN BMCR dataset](https://doi.org/10.60178/cbs.20230630-001), and [Nencki–Monash interoperability package](https://www.marmosetbrain.org/nencki_monash_template).
+The upstream transform components listed above are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sources include [BMA2.0 v5 (Gong et al.)](https://doi.org/10.6084/m9.figshare.29992687.v5), [RIKEN BMCR (Skibbe et al.)](https://doi.org/10.60178/cbs.20230630-001), and the [Nencki–Monash interoperability package (Majka et al.)](https://www.marmosetbrain.org/nencki_monash_template).
 
 The composites retain the component transform sequence and the original displacement-field grids. Displacement samples are stored as float32 with gzip compression and byte shuffling. For Paxinos ↔ BMA2.0, use the two published connections through NM.
 

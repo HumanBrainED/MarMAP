@@ -2,23 +2,23 @@
 
 This directory contains the upstream files used by the MarMAP project. Filenames and file contents follow the downloaded inputs. Standardized surfaces, capped and uncapped meshes, masks, deformation spheres, and vertex-wise features are kept in the corresponding MarMAP output directories.
 
-In the lists below, `{h}` expands to `lh` and `rh`. Paths are relative to this directory. The Zenodo archive contains the full input set. Use the [Zenodo record](https://doi.org/10.5281/zenodo.24698319) for template volumes absent from the GitHub repository.
+The tables below list the full MarMAP template input set. `{h}` expands to `lh` and `rh`. Paths are relative to this directory. Files marked **Zenodo only** are available in `MarMAP.zip` on [Zenodo](https://doi.org/10.5281/zenodo.24698319). In MarMAP file names, `MBM2.0` and `MBM3.0` refer to Marmoset Brain Mapping V2 and V3, respectively.
 
 ## BMA2019
 
 | Path | Files | Role |
 |---|---:|---|
-| `BMA2019/sp2_avg_mri_exvivo_t2wi_v1.0.0.nii.gz` | 1 | Population-average ex vivo T2-weighted reference. |
+| `BMA2019/sp2_avg_mri_exvivo_t2wi_v1.0.0.nii.gz` | 1 | **Zenodo only.** Population-average ex vivo T2-weighted reference. |
 | `BMA2019/bma_sp2.{h}.graymid.surf.gii` | 2 | Source midthickness surfaces. |
 | `BMA2019/bma_sp2.{h}.cortex.label.gii` | 2 | Native cortex definition. The corresponding BMA2.0 mesh uses the same vertex indexing and inherits this native cortex mask. |
 
-Sources [Brain/MINDS BMA 2019](https://datasets.brainminds.jp/brainminds/BMA-2019).
+Sources [Brain/MINDS BMA 2019](https://datasets.brainminds.jp/brainminds/BMA-2019) and [BMA2019 dataset DOI](https://doi.org/10.24475/bma.4520).
 
 ## BMA2.0
 
 | Path | Files | Role |
 |---|---:|---|
-| `BMA2.0/BMA2.0_avg_exvivo_T2WI.nii.gz` | 1 | Population-average ex vivo T2-weighted anatomical reference for the BMA2.0 common space. |
+| `BMA2.0/BMA2.0_avg_exvivo_T2WI.nii.gz` | 1 | **Zenodo only.** Population-average ex vivo T2-weighted anatomical reference for the BMA2.0 common space. |
 | `BMA2.0/BMA2.0.{h}.graymid.surf.gii` | 2 | Source midthickness surfaces. |
 | `BMA2.0/BMA2.0.{h}.white.surf.gii` | 2 | Source gray–white matter boundary surfaces. |
 | `BMA2.0/BMA2.0.{h}.pial.surf.gii` | 2 | Source pial surfaces. |
@@ -47,24 +47,37 @@ Sources [Marmoset Brain Mapping Project V3](https://marmosetbrainmapping.org/v3.
 
 | Path | Files | Role |
 |---|---:|---|
-| `NM/average_template_rgb.nii.gz` | 1 | Nencki–Monash RGB histology reference. |
+| `NM/average_template_rgb.nii.gz` | 1 | **Zenodo only.** Nencki–Monash RGB histology reference. |
 | `NM/midthickness.lh.surf.gii` | 1 | Original open left cortical sheet used for cap construction. |
 | `NM/annotations/maximum_probability_segmentation_streamlines.nii.gz` | 1 | Maximum-probability cortical parcellation sampled on the NM midthickness surface. |
 | `NM/annotations/atlas_labels.txt` | 1 | NM parcellation label IDs, names, and colors. |
 | `NM/annotations/full_thickness.nii.gz` | 1 | Upstream Laplace-method cortical thickness in millimeters, sampled on the NM midthickness surface. |
-| `Paxinos/atlas.nii.gz` | 1 | RGB reference for the Paxinos template. |
+| `Paxinos/atlas.nii.gz` | 1 | **Zenodo only.** RGB reference for the Paxinos template. |
 | `Paxinos/brain_midthickness.vtk` | 1 | Original open left cortical sheet. [Preparation](../notebooks/01_preparation.ipynb) converts the VTK coordinates from LPS to RAS before cap construction. |
 | `Paxinos/annotations/atlas_segmentation.nii.gz` | 1 | Paxinos parcellation sampled on the Paxinos midthickness surface. |
 | `Paxinos/annotations/atlas_labels.txt` | 1 | Paxinos parcellation label IDs, names, and colors. |
 
 The NM thickness volume is the `full_thickness.nii.gz` member of the Nencki–Monash main template ZIP. The native atlas agreement analysis uses the 116 region IDs shared by the NM and Paxinos label volumes.
 
-Sources [Nencki–Monash template and interoperability resources](https://www.marmosetbrain.org/nencki_monash_template), [Majka et al., NeuroImage](https://doi.org/10.1016/j.neuroimage.2020.117625), and the [Marmoset Brain Connectivity Atlas - Paxinos template package](https://r.marmosetbrain.org/marmoset_brain_template.zip).
+Sources [Nencki–Monash template and interoperability resources](https://www.marmosetbrain.org/nencki_monash_template), [Majka et al., NeuroImage](https://doi.org/10.1016/j.neuroimage.2020.117625), and the [Marmoset Brain Connectivity Atlas - Paxinos template package](https://r.marmosetbrain.org/marmoset_brain_template.zip) · [Companion paper (Majka et al., 2016)](https://doi.org/10.1002/cne.24023).
 
-## Additional volumetric references
+## Additional volumetric references (Zenodo only)
 
 | Path | Files | Role and source |
 |---|---:|---|
-| `BMA2017/bma-1-mri.nii.gz` | 1 | Ex vivo MRI reference for the intermediate space in the NM–BMA2.0 transform. [Brain/MINDS BMA 2017](https://datasets.brainminds.jp/brainminds/BMA-2017) · [Woodward et al., Scientific Data](https://doi.org/10.1038/sdata.2018.9) |
+| `BMA2017/bma-1-mri.nii.gz` | 1 | Ex vivo MRI reference for the intermediate space in the NM–BMA2.0 transform. [Brain/MINDS BMA 2017](https://datasets.brainminds.jp/brainminds/BMA-2017) · [Woodward et al., Scientific Data](https://doi.org/10.1038/sdata.2018.9) · [BMA2017 dataset DOI](https://doi.org/10.24475/bma.2799) |
 | `STPT/STPT_template.nii.gz` | 1 | Serial two-photon tomography (STPT) reference for the intermediate space in the MBM3.0–BMA2.0 transform. [RIKEN BMCR dataset](https://doi.org/10.60178/cbs.20230630-001) |
-| `MBM2.0/Liu_et_al_template_sym_T2_80um.nii.gz` | 1 | Symmetric 80 μm T2 reference supplied for [NM–MBM2.0](https://www.marmosetbrain.org/nencki_monash_template). BMCR also used a symmetric 80 μm T2 reference for [STPT–MBM2.0](https://doi.org/10.1371/journal.pbio.3002158). |
+| `MBM2.0/Liu_et_al_template_sym_T2_80um.nii.gz` | 1 | Symmetric 80 μm T2 reference supplied for [NM–MBM2.0](https://www.marmosetbrain.org/nencki_monash_template). BMCR also used a symmetric 80 μm T2 reference for [STPT–MBM2.0](https://doi.org/10.1371/journal.pbio.3002158). [MBM2.0 project paper (Liu et al., 2020)](https://doi.org/10.1038/s41593-019-0575-0) |
+
+## Source licenses
+
+| Material | Credit | Upstream license |
+|---|---|---|
+| BMA2017 and BMA2019 template inputs | Woodward et al., Brain/MINDS | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| BMA2.0 v5 template inputs | Gong et al., Brain/MINDS | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| MBM2.0 and MBM3.0 template inputs, including the 80 μm T2 reference for MBM2.0 | Liu et al., Marmoset Brain Mapping Project | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| Nencki–Monash template inputs | Majka et al., Marmoset Brain Connectivity Atlas | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Digital Paxinos template inputs | Majka et al., based on Paxinos et al. (2012) | [CC BY-NC 3.0 Unported](https://creativecommons.org/licenses/by-nc/3.0/), as stated in the [package README](https://r.marmosetbrain.org/marmoset_brain_template_readme.txt) |
+| BMCR STPT reference volume | Skibbe et al., RIKEN BMCR | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+The normalized MBM3.0 spheres in `surfaces/` are distributed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

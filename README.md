@@ -16,7 +16,7 @@ This repository provides the following resources:
 - [Documentation on the volume transform files, their sources, and their use](volume_transforms/README.md)
 - [Jupyter notebooks](#jupyter-notebooks) covering surface preparation, registration evaluation, and usage examples, with executable code, Markdown explanations, and figures
 
-The **Zenodo archive** provides the complete release, including 14 individually downloadable H5 files for volumetric transformations. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24698319.svg)](https://doi.org/10.5281/zenodo.24698319)
+The full MarMAP release is available on [Zenodo](https://doi.org/10.5281/zenodo.24698319). The ZIP includes seven anatomical reference volumes that are not included in this repository. The 14 volumetric H5 transforms are available as individual downloads from the same record. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24698319.svg)](https://doi.org/10.5281/zenodo.24698319)
 
 **Authors**  
 [Zi-Xuan Zhou](https://orcid.org/0000-0002-9894-7934), [Ting Xu](https://github.com/TingsterX), and [Thomas Funck](https://github.com/tfunck) (Child Mind Institute)
